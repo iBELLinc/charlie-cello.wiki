@@ -9,3 +9,4 @@ The main purpose for Charlie was to provide a way for users to select their own 
 * User Command Handling
 * User Role Selection Assistance
 
+Click one of the links above to learn more about that portion of code.
