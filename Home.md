@@ -5,7 +5,7 @@ Rather than provide documentation for the average user I believe it would be mor
 The main purpose for Charlie was to provide a way for users to select their own server roles according to the categories that they define themselves with. This allows other server members to click on them and potentially identify similarities/differences with them such as location, gender, musical experience, etc.
 
 ### Charlie's code is broken up into the following general categories:
-* Date/Time Event Triggers
+* [Date/Time Event Triggers](https://github.com/iBELLinc/charlie-cello/wiki/Event-Triggers)
 * User Command Handling
 * User Role Selection Assistance
 
